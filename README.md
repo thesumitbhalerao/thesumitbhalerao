@@ -1,53 +1,114 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:2563EB&height=180&section=header&text=Sumit%20Bhalerao&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="Sumit Bhalerao" width="100%"/>
+<img src="./assets/profile-banner.svg" alt="Sumit Bhalerao — Aspiring Data Analyst" width="100%"/>
 
-### Aspiring Data Analyst | Python & SQL
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sumit-bhalerao-83177a391)
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sumitbhalerao2006@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Explore%20Projects-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/thesumitbhalerao?tab=repositories)
 
-**Turning raw data into meaningful insights.**
+**Turning raw data into meaningful insights and better decisions.**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-🟢 Open to entry-level data analyst opportunities
+![Status](https://img.shields.io/badge/STATUS-OPEN%20TO%20WORK-0D9488?style=flat-square)
 
 </div>
 
-## About me
+## 01 · Professional overview
 
-I'm a Computer Science graduate from Maharashtra, India, building practical skills in data analytics. I enjoy working with Python, writing SQL queries, exploring datasets and solving problems through logical thinking.
+I am a B.Sc. Computer Science graduate based in Maharashtra, India, pursuing a career in data analytics. My current strengths are Python, SQL and logical problem-solving. I am building a project portfolio that connects analytical techniques with practical business questions.
 
-- **Education:** B.Sc. Computer Science
-- **Core skills:** Python, SQL and MySQL
-- **Focus:** Data exploration, business analysis and analytical problem-solving
-- **Career goal:** Entry-level Data Analyst
+| Education | Core skills | Career focus |
+| :--- | :--- | :--- |
+| B.Sc. Computer Science · 2026 | Python · SQL · MySQL | Entry-level Data Analyst |
 
-## Featured projects
+## 02 · Selected analytics projects
 
-| Project | Focus |
-| --- | --- |
-| [Student Performance Analysis Dashboard](https://github.com/thesumitbhalerao/Student-Performance-Analysis-Dashboard) | Educational data analysis |
-| [Marketing Campaign Effectiveness Study](https://github.com/thesumitbhalerao/Marketing-Campaign-Effectiveness-Study) | Marketing performance analysis |
-| [Sales Forecasting and Analytics Platform](https://github.com/thesumitbhalerao/Sales-Forecasting-and-Analytics-Platform) | Sales analytics and forecasting |
-| [House Price Prediction System](https://github.com/thesumitbhalerao/House-Price-Prediction-System) | Predictive analytics |
-| [SQL Assignments](https://github.com/thesumitbhalerao/SQL_Assignments) | Hands-on SQL practice |
+<table>
+<tr>
+<td width="50%" valign="top">
 
-## Technical toolkit
+### [01 — Sales Forecasting & Analytics](https://github.com/thesumitbhalerao/Sales-Forecasting-and-Analytics-Platform)
 
-| Area | Skills |
-| --- | --- |
-| Programming | Python, functions, collections, OOP |
-| Databases | MySQL, SQL, joins, subqueries, views |
-| Development | GitHub, HTML, CSS |
-| Learning focus | Data cleaning, visualization and business reporting |
+Explore sales trends, product performance, customer segments and future sales using forecasting and dashboard visualizations.
 
-## Let's connect
+`Business Analytics` `Time Series` `Streamlit`
 
-I'm interested in opportunities to learn, contribute and solve real-world business problems using data.
+[Explore project →](https://github.com/thesumitbhalerao/Sales-Forecasting-and-Analytics-Platform)
 
-[Explore my repositories](https://github.com/thesumitbhalerao?tab=repositories)
+</td>
+<td width="50%" valign="top">
+
+### [02 — Marketing Campaign Effectiveness](https://github.com/thesumitbhalerao/Marketing-Campaign-Effectiveness-Study)
+
+Evaluate campaign ROI, conversion rates and channel performance to support marketing decisions.
+
+`EDA` `ROI Analysis` `Statistics`
+
+[Explore project →](https://github.com/thesumitbhalerao/Marketing-Campaign-Effectiveness-Study)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [03 — Student Performance Dashboard](https://github.com/thesumitbhalerao/Student-Performance-Analysis-Dashboard)
+
+Explore academic and behavioral factors associated with student grades through an interactive dashboard.
+
+`Data Exploration` `Visualization` `Streamlit`
+
+[Explore project →](https://github.com/thesumitbhalerao/Student-Performance-Analysis-Dashboard)
+
+</td>
+<td width="50%" valign="top">
+
+### [04 — House Price Prediction](https://github.com/thesumitbhalerao/House-Price-Prediction-System)
+
+Compare regression models for predicting house prices using MAE, RMSE and R² evaluation metrics.
+
+`Regression` `Model Evaluation` `Python`
+
+[Explore project →](https://github.com/thesumitbhalerao/House-Price-Prediction-System)
+
+</td>
+</tr>
+</table>
+
+## 03 · Technical toolkit
+
+**Core skills**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-2563EB?style=for-the-badge&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+| Area | Practice and learning |
+| :--- | :--- |
+| Python | Functions, collections, object-oriented programming |
+| SQL | Joins, subqueries, aggregate functions, views |
+| Analytics development | Data cleaning, EDA, visualization and reporting |
+| Tools used in portfolio projects | Pandas, NumPy, Matplotlib, Seaborn, Streamlit |
+
+## 04 · Hands-on practice
+
+- [SQL Assignments](https://github.com/thesumitbhalerao/SQL_Assignments) — database query practice.
+- [SQL Fundamentals](https://github.com/thesumitbhalerao/SQL_1st) — foundational MySQL exercises.
+- [Python OOP Practice](https://github.com/thesumitbhalerao/python-oop-classes-objects) — programming fundamentals.
+
+## 05 · Connect with me
+
+I welcome conversations about entry-level data analyst roles, internships and opportunities to contribute to real-world analytics projects.
+
+**Email:** [sumitbhalerao2006@gmail.com](mailto:sumitbhalerao2006@gmail.com)  
+**LinkedIn:** [Sumit Bhalerao](https://www.linkedin.com/in/sumit-bhalerao-83177a391)  
+**GitHub:** [@thesumitbhalerao](https://github.com/thesumitbhalerao)
+
+---
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:0D1117&height=100&section=footer" width="100%" alt=""/>
+
+**Stay curious. Ask better questions. Let the data speak.**
+
+[View all repositories](https://github.com/thesumitbhalerao?tab=repositories) · [Connect on LinkedIn](https://www.linkedin.com/in/sumit-bhalerao-83177a391)
+
 </div>
